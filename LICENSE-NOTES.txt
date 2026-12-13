@@ -1,0 +1,3 @@
+Project source: provided as a starter template.
+No third-party font binaries are bundled. Font family names refer to Android system fonts.
+Emoji are Unicode characters rendered by the Android system; this project does not bundle proprietary emoji artwork.
